@@ -1,0 +1,17 @@
+The Arduino Uno is programmed to control an LED connected to digital pin 7. The pin is configured as an output. The LED turns ON when the pin is HIGH and remains ON for 30 seconds using a k function. Then it turns OFF when the pin is LOW and stays OFF for another 30 seconds. This process repeats continuously.
+
+code:
+
+void setup(){
+  pinMode(7,OUTPUT);
+}
+void loop(){
+  digitalWrite(7,HIGH);
+  delay(500);
+  digitalWrite(7,LOW);
+  delay(500);
+}
+
+circuit diagram:
+ i used Wokwi for online  simulation and the link in below
+link: https://wokwi.com/projects/new/arduino-uno
